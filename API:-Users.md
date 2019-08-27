@@ -1,49 +1,48 @@
-
-
-### Users
-
-## Get All Users
+# Users
+### Get All Users
 `GET localhost:3000/api/user`
 
 Returns: 200
-`[
-     {
-         "name": {
-             "firstName": "nick",
-             "lastName": "hutchinson"
+
+     [
+         {
+             "name": {
+                 "firstName": "nick",
+                 "lastName": "hutchinson"
+             },
+             "breweryManager": {
+                 "isManager": false,
+                 "brewery": ""
+             },
+             "_id": "5d64add7143f92681050204a",
+             "username": "hutch",
+             "email": "nickhutchinson@me.com",
+             "location": "Atlanta",
+             "__v": 0
          },
-         "breweryManager": {
-             "isManager": false,
-             "brewery": ""
-         },
-         "_id": "5d64add7143f92681050204a",
-         "username": "hutch",
-         "email": "nickhutchinson@me.com",
-         "location": "Atlanta",
-         "__v": 0
-     },
-     {
-         "name": {
-             "firstName": "nick",
-             "lastName": "hutchinson"
-         },
-         "breweryManager": {
-             "isManager": false,
-             "brewery": ""
-         },
-         "_id": "5d64b333e4830f681c70543a",
-         "username": "nick",
-         "email": "nickhutchinson@you.com",
-         "location": "Atlanta",
-         "__v": 0
-     }
- ]`
- 
- ## Get User
- `GET localhost:3000/api/user/<id>`
+         {
+             "name": {
+                 "firstName": "nick",
+                 "lastName": "hutchinson"
+             },
+             "breweryManager": {
+                 "isManager": false,
+                 "brewery": ""
+             },
+             "_id": "5d64b333e4830f681c70543a",
+             "username": "nick",
+             "email": "nickhutchinson@you.com",
+             "location": "Atlanta",
+             "__v": 0
+         }
+     ]
+
+ ### Get User
+ `GET localhost:3000/api/user/<_id>`
  
  Returns: 200
- `{
+
+    {
       "name": {
           "firstName": "nick",
           "lastName": "hutchinson"
@@ -57,13 +56,15 @@ Returns: 200
       "email": "nickhutchinson@me.com",
       "location": "Atlanta",
       "__v": 0
-  }`
+    }
+
   
-   ## Create User
+ ### Create User
    `POST localhost:3000/api/user`
    
    Body:
-   `{
+
+    {
     	"username" : "nick",
     	"name" : {
     		"firstName" : "nick",
@@ -75,10 +76,10 @@ Returns: 200
     		"brewery" : ""
     	},
     	"location" : "Atlanta"
-    }`
+    }
    
-   Returns: 201
-   `/api/user/5d64b333e4830f681c70543a`
+   Returns: 201   
+   `/api/user/5d64b333e4830f681c70543a`  
    This is a reference link to the created resource
  
 
