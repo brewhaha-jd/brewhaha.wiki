@@ -75,7 +75,8 @@ Returns: 200
     		"isManager" : "false",
     		"brewery" : ""
     	},
-    	"location" : "Atlanta"
+    	"location" : "Atlanta",
+        "password" : "123456"
     }
    
    Returns: 201   
