@@ -1,6 +1,4 @@
-# API Reference
 
-[https://www.getpostman.com/collections/1529c1cf1f37a266c471][Link to sample API requests in Postman]
 
 ### Users
 
