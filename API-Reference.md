@@ -1,1 +1,1 @@
-asdfa
+[Users](https://github.com/brewhaha-jd/brewhaha/wiki/API:-Users)
