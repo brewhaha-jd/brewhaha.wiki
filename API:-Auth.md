@@ -1,7 +1,7 @@
 # Auth
 These routes do not require authentication
 ### Create User
-   `POST localhost:3000/api/user`
+   `POST localhost:3000/api/auth/createUser`
    
    Body:
 
@@ -23,6 +23,23 @@ These routes do not require authentication
    Returns: 201   
    `/api/user/5d64b333e4830f681c70543a`  
    This is a reference link to the created resource
+
+### Login
+   `GET localhost:3000/api/auth/login`
+   
+   Body:
+
+    {
+        "username" : "nick",  
+        "password" : "123456"  
+    }
+   Returns 200:
+
+    {
+        "token" : "veryLongStringHere",  
+        "refreshToken" : "PrettyLongStringHere"  
+    }
+   These tokens are used for authentication
  
 
 
