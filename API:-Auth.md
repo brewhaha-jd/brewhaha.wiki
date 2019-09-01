@@ -40,6 +40,22 @@ These routes do not require authentication
         "refreshToken" : "PrettyLongStringHere"  
     }
    These tokens are used for authentication
+
+
+### Token
+   `POST localhost:3000/api/auth/token`
+   
+   Body:
+
+    {
+        "refreshToken" : "PrettyLongTokenHere",  
+        "username" : "hutch"  
+    }
+   Returns 202:  
+    `NewVeryLongTokenHere`  
+   These tokens are used for authentication
+
+
  
 
 
