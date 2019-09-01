@@ -1,4 +1,5 @@
 # Users
+These routes require authentication! Use header `x-access-token` and pass in `token` given from `/api/auth/login` or `/api/auth/token`
 ### Get All Users
 `GET localhost:3000/api/user`
 
@@ -57,33 +58,6 @@ Returns: 200
       "location": "Atlanta",
       "__v": 0
     }
-
-  
- ### Create User
-   `POST localhost:3000/api/user`
-   
-   Body:
-
-    {
-    	"username" : "nick",
-    	"name" : {
-    		"firstName" : "nick",
-    		"lastName" : "hutchinson"
-    	},
-    	"email" : "nickhutchinson@you.com",
-    	"breweryManager" : {
-    		"isManager" : "false",
-    		"brewery" : ""
-    	},
-    	"location" : "Atlanta",
-        "password" : "123456"
-    }
-   
-   Returns: 201   
-   `/api/user/5d64b333e4830f681c70543a`  
-   This is a reference link to the created resource
- 
-
 
 
 
