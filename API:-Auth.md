@@ -1,4 +1,5 @@
 # Auth
+These routes do not require authentication
 ### Create User
    `POST localhost:3000/api/user`
    
