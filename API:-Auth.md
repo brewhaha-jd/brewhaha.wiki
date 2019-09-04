@@ -25,7 +25,7 @@ These routes do not require authentication
    This is a reference link to the created resource
 
 ### Login
-   `GET localhost:3000/api/auth/login`
+   `POST localhost:3000/api/auth/login`
    
    Body:
 
