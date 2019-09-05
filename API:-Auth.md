@@ -31,13 +31,14 @@ These routes do not require authentication
 
     {
         "username" : "nick",  
-        "password" : "123456"  
+        "password" : "123456"
     }
    Returns 200:
 
     {
         "token" : "veryLongStringHere",  
-        "refreshToken" : "PrettyLongStringHere"  
+        "refreshToken" : "PrettyLongStringHere",   
+        "userId" : "5d65532b1e38ad6c778563e7"  
     }
    These tokens are used for authentication
 
