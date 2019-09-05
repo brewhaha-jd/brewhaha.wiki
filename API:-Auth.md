@@ -56,6 +56,17 @@ These routes do not require authentication
    These tokens are used for authentication
 
 
+### Logout
+   `POST localhost:3000/api/auth/logout`
+   
+   Body:
+
+    {
+        "userId" : "5d65532b1e38ad6c778563e7"   
+    }
+   Returns 204   
+
+
  
 
 
